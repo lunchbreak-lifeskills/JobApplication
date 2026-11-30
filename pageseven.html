@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<!--
+  Name: Robin Luo
+  Date: September 3, 2026
+  HTML for practice job application
+  
+    ** DEMOGRAPHICS PAGE **
+
+  Fake Jobs Incorporated
+-->
+<html lang="en">
+  <head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles.css">
+    <script src="index.js"></script>
+    <link rel="icon" type="image/ico" href="/images/test.ico">
+    
+    <meta charset="utf-8">
+    <title>Fake Jobs Incorporated</title>
+  </head>
+  <body id="body">
+
+    <header id="header">
+      <h1>Fake Jobs Incorporated</h1>
+      <h3>A Great Place to Work!</h3>
+    </header>
+
+    <section id="message">
+      <p>
+        <b>Department:</b> Fake Counter <br>
+        <b>Location:</b> Fake Red Bank, New Jersey <br>
+        <b>Salary:</b> $17.75 Fake Dollars Per Hour
+      </p>
+    </section>
+
+    <section id="questions">
+      <!-- <h1>THIS IS PAGE SIX</h1> -->
+      <h1>Demographics</h1>
+
+      <form id="demographics" action="" onsubmit="return false">
+        
+        <label for="gender">Gender<span class="red">*</span></label><br>
+        <select id="gender" class="drop" data-field="gender" required>
+        <option value="male">Male</option>
+        <option value="female">Female</option>
+        <option value="other">Other</option>
+        </select><br><br> 
+
+        <label for="ethnicity">Ethnicity<span class="red">*</span></label><br>
+        <select id="ethnicity" class="drop" data-field="ethnicity" required>
+            <option value="hispanic">Hispanic or Latino</option>
+            <option value="notHispanic">Not Hispanic or Latino</option>
+            <option value="other">Other</option>
+        </select><br><br> 
+
+        <label for="race">Race<span class="red">*</span></label><br>
+        <select id="race" class="drop" data-field="race" required>
+            <option value="asian">Asian</option>
+            <option value="black">Black or African American</option>
+            <option value="hispanic">Hispanic or Latino</option>
+            <option value="mena">Middle Eastern or North African</option>
+            <option value="native">Native American or Alaska Native</option>
+            <option value="pacific">Native Hawaiian or Other Pacific Islander</option>
+            <option value="white">White</option>
+
+            <option value="twoormore">Two or More Races</option>
+            <option value="other">Other</option>
+        </select><br><br> 
+
+        <input type="submit" value="Check This Page (continue if you see no errors)" class="smallButton">
+
+      </form>
+    </section>
+
+    <section id="buttons">
+        <button id="six">Back</button><br>
+        <button id="finish">Finish Application</button><br>
+    </section>
+
+    <br><hr>
+
+    <br>
+
+    <button id="home">Home</button><br>
+
+    <footer>
+      <p>Copyright &copy; 2026 Fake Jobs Incorporated</p>
+      <p>Fake Jobs Incorporated is excited about our fake future together! We look forward to recieving your fake application!</p>
+    </footer>
+
+        <!-- hidden buttons for initializing -->
+    <button hidden class="apply"></button><br>
+    <button hidden id="two"></button><br>
+    <button hidden id="home"></button><br>
+    <button hidden id="three"></button><br>
+    <button hidden id="four"></button><br>
+    <button hidden id="five"></button><br>
+    <button hidden id="six"></button><br>
+    <button hidden id="seven"></button><br>
+    <button hidden id="reset"></button><br>
+    <button hidden id="finish"></button><br>
+
+  </body>
+</html>

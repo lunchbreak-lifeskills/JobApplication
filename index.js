@@ -36,6 +36,7 @@
     id("four").addEventListener("click", four);
     id("five").addEventListener("click", five);
     id("six").addEventListener("click", six);
+    id("seven").addEventListener("click", seven);
     id("finish").addEventListener("click", finish);
     id("home").addEventListener("click", home);
     id("reset").addEventListener("click", reset);
@@ -77,6 +78,10 @@
 
   function six() {
     window.location.href = "pagesix.html";
+  }
+
+  function seven() {
+    window.location.href = "pageseven.html";
   }
 
   function finish() {
